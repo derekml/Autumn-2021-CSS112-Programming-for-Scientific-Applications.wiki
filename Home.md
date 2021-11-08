@@ -1,0 +1,6 @@
+Welcome to the Autumn-2021-CSS112-Programming-for-Scientific-Applications wiki!
+
+# Week 7
+Assignments:
+Reading Quiz 8
+Homework 4
